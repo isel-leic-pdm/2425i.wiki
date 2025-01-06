@@ -36,7 +36,7 @@
 * 16:30 - available, edit with repo URI and student numbers
 
 ### Monday, 2024-01-20
-* 10:00 - available, edit with repo URI and student numbers
+* 10:00 - https://github.com/constancacastro/LEIC-52D-51D-PDM, Nº50523 + Nº50480
 * 11:15 - available, edit with repo URI and student numbers
 * 14:00 - available, edit with repo URI and student numbers
 * 15:15 - https://github.com/isel-leic-pdm/project-2024-g15 48297 48305 48252
