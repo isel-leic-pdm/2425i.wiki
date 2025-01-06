@@ -47,7 +47,7 @@
 * 11:15 - available, edit with repo URI and student numbers
 * 14:00 - available, edit with repo URI and student numbers
 * 15:15 - available, edit with repo URI and student numbers
-* 16:30 - available, edit with repo URI and student numbers
+* 16:30 - https://github.com/isel-leic-pdm/project-2024-g42 - 49751, 49988
 
 ### Wednesday, 2024-01-22
 * 10:00 - available, edit with repo URI and student numbers
