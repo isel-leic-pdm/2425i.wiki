@@ -40,7 +40,7 @@
 * 11:15 - https://github.com/isel-leic-pdm/project-2024-g26 - 49417, 48876, 47266
 * 14:00 - https://github.com/isel-leic-pdm/project-2024-g13 students: 50538; 50496; 50504. 
 * 15:15 - https://github.com/isel-leic-pdm/project-2024-g15 48297 48305 48252
-* 16:30 - available, edit with repo URI and student numbers
+* 16:30 - https://github.com/isel-leic-pdm/project-2024-g02 50518 50521
 
 ### Tuesday, 2024-01-21
 * 10:00 - available, edit with repo URI and student numbers
