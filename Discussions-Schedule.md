@@ -52,7 +52,7 @@
 ### Wednesday, 2024-01-22
 * 10:00 - https://github.com/isel-leic-pdm/project-2024-g41 [50549,50552,50494]
 * 11:15 - https://github.com/isel-leic-pdm/project-2024-g48 - 50487
-* 14:00 - available, edit with repo URI and student numbers
+* 14:00 - https://github.com/isel-leic-pdm/project-2024-g03 [50471, 50543, 50560]
 * 15:15 - https://github.com/isel-leic-pdm/project-2024-g28 [49337, 49481, 49486]
 * 16:30 - available, edit with repo URI and student numbers
 
