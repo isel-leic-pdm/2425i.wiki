@@ -60,7 +60,7 @@
 * 11:15 - available, edit with repo URI and student numbers
 * 14:00 - available, edit with repo URI and student numbers
 * 15:15 - available, edit with repo URI and student numbers
-* 16:30 - https://github.com/isel-leic-pdm/project-2024-g03 [50471, 50543, 50560]
+* 17:00 - https://github.com/isel-leic-pdm/project-2024-g03 [50471, 50543, 50560]
 
 
 
