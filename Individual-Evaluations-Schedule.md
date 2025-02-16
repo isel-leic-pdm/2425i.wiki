@@ -8,7 +8,7 @@
 * 16:30 - available, edit with student number
 
 ### Thursday, 2025-02-20
-* 10:00 - available, edit with student number
+* 10:00 - 50523
 * 11:15 - 41486
 * 14:00 - A47813
 * 15:15 - available, edit with student number
