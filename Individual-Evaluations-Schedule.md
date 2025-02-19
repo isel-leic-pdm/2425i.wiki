@@ -3,13 +3,11 @@
 ### Wednesday, 2025-02-19
 * 10:00 - 48863
 * 11:15 - 47076
-* 14:00 - available, edit with student number
-* 15:15 - available, edit with student number
-* 16:30 - available, edit with student number
+* 14:00 - 46042
 
 ### Thursday, 2025-02-20
 * 10:00 - 50523
 * 11:15 - 41486
 * 14:00 - A47813
 * 15:15 - A47244
-* 17:00 - 46042
+
